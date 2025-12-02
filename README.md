@@ -2,6 +2,14 @@
 
 A beautiful, gamified habit tracking app built with Expo + React Native. Track multiple habits, build streaks, earn points, level up through ranks, and celebrate your progress with satisfying animations and sounds!
 
+## 📸 Screenshots
+
+<p align="center">
+  <img src="assets/screenshots/IMG_2446.png" width="250" alt="Habit Selection" />
+  <img src="assets/screenshots/IMG_2447.png" width="250" alt="Home Screen" />
+  <img src="assets/screenshots/IMG_2448.png" width="250" alt="Profile Screen" />
+</p>
+
 ## ✨ Features
 
 ### 🎯 Multi-Habit Tracking
