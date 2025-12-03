@@ -341,18 +341,6 @@ With more time, I would add:
 
 ---
 
-## Questions Before I Proceed
-
-1. **Avatar Style**: Should I use emoji (😊/😢) or would you prefer I create simple placeholder images? Emoji is faster and works universally.
-
-2. **History Screen**: Should I implement this optional screen, or skip it for MVP?
-
-3. **Any specific habits** you want in the predefined list, or should I use the defaults from the spec?
-
-4. **Color preferences**: Are the proposed colors acceptable, or do you have a specific palette in mind?
-
----
-
 ## Ready to Build?
 
 Once you've reviewed this walkthrough and answered any questions (or confirmed defaults are fine), I'll generate all the code files following this plan.
